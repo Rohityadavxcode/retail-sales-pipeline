@@ -1,0 +1,26 @@
+# Python virtual environment
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Secrets and local environment variables (NEVER commit .env!)
+.env
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+
+# Optional generated logs
+*.log
+
+# Local video draft & HyperFrames render workspaces (final video lives in demo/)
+brag-output/
+brag-output-real/
+brag-output-collage/
+brag-output-original/
+.hyperframes/
